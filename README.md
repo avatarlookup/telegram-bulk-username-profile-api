@@ -1,5 +1,9 @@
 # Telegram bulk username profile — official API examples | AvatarLookup
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.** The product it documents is no longer offered by AvatarLookup.
+> See the current official examples at **https://github.com/avatarlookup** and the API documentation at **https://avatarlookup.com/api-docs**.
+
 Return available Telegram user ID, activity-day and avatar URL signals for an authorized list of usernames.
 
 This repository covers the **asynchronous, file-based** product `tg_username_profile_batch`. Submit a file, keep the returned task ID, poll it, then use the result URL after success. It is separate from synchronous `/api/v1/check` and `/api/v1/batch-check` integrations.
